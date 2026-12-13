@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.firfir.app",
+      "sha256_cert_fingerprints": [
+        "8C:75:84:69:FC:AC:2C:D6:EE:5A:E0:C5:04:8C:89:5C:98:E2:5E:3E:CF:1C:04:35:6A:24:C2:27:D6:22:D4:F0",
+        "AF:FD:B9:30:25:42:BE:14:35:EB:BE:40:3C:2B:75:F9:9D:5F:03:5A:D0:98:5C:29:03:86:4F:FE:7A:CA:9A:94"
+      ]
+    }
+  }
+]
